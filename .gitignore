@@ -1,0 +1,4 @@
+node_modules/
+site/app.js
+site/app.js.LEGAL.txt
+site/pdf.worker.min.mjs

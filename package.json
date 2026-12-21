@@ -1,0 +1,22 @@
+{
+  "name": "pdf-desk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Merge, split, reorder, rotate and make PDFs in your browser. Files never leave your device.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/pdf.test.js",
+    "serve": "python -m http.server 8100 --directory site"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38"
+  }
+}
